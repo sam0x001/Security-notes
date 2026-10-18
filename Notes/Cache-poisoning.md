@@ -1,16 +1,4 @@
----
-title: "Web-Cache Poisoning"
-description: "My notes about Cache Poisoning in web applications"
-pubDate: 2026-08-23
-tags: ["Web-Cache", "Poisoning", "Vulnerability", "OWASP"]
-index: false
-author: "Sam"
-author-profile: "/avatar.jpg"
-verified: true
-dir: ltr
-lang: en
-cover: "/covers/poisoning.jpg"
----
+# Web-Cache Poisoning
 **Category:** `[Server-Side]`  
 **Severity:** `[Medium to Critical]`  
 **Impact:** `[Stored XSS, DoS, arbitrary redirection, Session/Data theft]`  

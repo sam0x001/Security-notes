@@ -1,16 +1,4 @@
----
-title: "Business Logic Vulnerabilities"
-description: "My notes about Logic Flaws"
-pubDate: 2026-08-26
-tags: ["Business Logic", "Logic Flaw", "Vulnerability", "OWASP"]
-index: false
-author: "Sam"
-author-profile: "/avatar.jpg"
-verified: true
-dir: ltr
-lang: en
-cover: "/covers/logic.jpg"
----
+# Business Logic bugs (logic flaws)
 **Category:** `[Server-Side]`  
 **Severity:** `[High to Critical]`  
 **Impact:** `[Price manipulation, Promo abuse, Payment bypass, Unauthorized data access, Privilege escalation, Resource exhaution, etc...]`  

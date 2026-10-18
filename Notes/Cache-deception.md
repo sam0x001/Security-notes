@@ -1,16 +1,4 @@
----
-title: "Web-Cache Deception"
-description: "My notes about Cache Deception in web applications"
-pubDate: 2026-08-26
-tags: ["Web-Cache", "Deception", "Vulnerability", "OWASP"]
-index: false
-author: "Sam"
-author-profile: "/avatar.jpg"
-verified: true
-dir: ltr
-lang: en
-cover: "/covers/deception.jpg"
----
+# Web-Cache Deception
 **Category:** `[Server-Side]`  
 **Severity:** `[High to Critical]`  
 **Impact:** `[Data theft, Session/Token leakage, Account Takeover, etc...]` 

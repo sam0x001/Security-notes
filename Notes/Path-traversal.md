@@ -1,16 +1,4 @@
----
-title: "Path Traversal attacks"
-description: "Path Traversal notes"
-pubDate: 2026-08-22
-tags: ["Path Traversal", "Vulnerability", "OWASP"]
-index: false
-author: "Sam"
-author-profile: "/avatar.jpg"
-verified: true
-dir: ltr
-lang: en
-cover: "/covers/path-traversal.jpg"
----
+# Path Traversal attacks
 **Category:** `[Server-Side]`  
 **Severity:** `[Medium to Critical]`  
 **Impact:** `[Information Disclosure, File Read/Write, RCE]`  

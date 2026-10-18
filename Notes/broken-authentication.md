@@ -1,16 +1,4 @@
----
-title: "Broken Authentication"
-description: "My notes about authentication vulnerabilities"
-pubDate: 2026-09-07
-tags: ["Authentication", "Broken Authentication", "Vulnerability", "OWASP"]
-index: false
-author: "Sam"
-author-profile: "/avatar.jpg"
-verified: true
-dir: ltr
-lang: en
-cover: "/covers/auth.jpg"
----
+# Broken Authentication
 **Category:** `[Server-Side]`  
 **Severity:** `[High to Critical]`  
 **Impact:** `[ATO, Unauthorized Access, Data Expose, Privilege Escalation, etc...]`

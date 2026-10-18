@@ -1,16 +1,4 @@
----
-title: "Cross-Site Request Forgery"
-description: "My notes about CSRF"
-pubDate: 2026-08-31
-tags: ["CSRF", "Vulnerability", "OWASP"]
-index: false
-author: "Sam"
-author-profile: "/avatar.jpg"
-verified: true
-dir: ltr
-lang: en
-cover: "/covers/csrf.jpg"
----
+# Cross-Site Request Forgery
 **Category:** `[Client-Side]`  
 **Severity:** `[Medium to High/Critical]`  
 **Impact:** `[ATO, Unauthorized Financial Transactions, Privilege Escalation, etc...]`

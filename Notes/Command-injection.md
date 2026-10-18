@@ -1,16 +1,4 @@
----
-title: "OS Command Injection notes"
-description: "My notes about Command Injection"
-pubDate: 2026-08-22
-tags: ["Command Injection", "Vulnerability", "OWASP"]
-index: false
-author: "Sam"
-author-profile: "/avatar.jpg"
-verified: true
-dir: ltr
-lang: en
-cover: "/covers/cinject.jpg"
----
+# OS Command Injection
 **Category:** `[Server-Side]`  
 **Severity:** `[High to Critical]`  
 **Impact:** `[Data manipulation, System takeover, Privilege escalation, etc]`
