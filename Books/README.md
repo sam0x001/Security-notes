@@ -4,6 +4,8 @@ I'm sharing what I write about security vulnerabilities & network as PDF here.
  
 If you have any questions or suggestions, or if you notice any problems in my notes, please contact me through the [S0x01Bot](https://t.me/s0x01bot) on Telegram, or [My Social Accounts](https://saminium.vercel.app/#socials)
 
+---
+## Table of contents
 
 | Title | Description | Link |
 | :--- | :--- | :--- |
