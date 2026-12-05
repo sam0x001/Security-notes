@@ -205,5 +205,3 @@ Other tricks:
 - Maintain clear design documents and data flows for all transactions and workflows, noting any assumptions that are made at each stage.
 - Write code as clearly as possible. If it's difficult to understand what is supposed to happen, it will be difficult to spot any logic flaws. Ideally, well-written code shouldn't need documentation to understand it. In unavoidably complex cases, producing clear documentation is crucial to ensure that other developers and testers know what assumptions are being made and exactly what the expected behavior is.
 - Note any references to other code that uses each component. Think about any side-effects of these dependencies if a malicious party were to manipulate them in an unusual way.
-
-[← Return to OWASP Notes](/blog/owasp-notes)

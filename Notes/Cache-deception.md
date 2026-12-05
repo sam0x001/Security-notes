@@ -369,6 +369,3 @@ In plain terms: Cache normalizes; origin does not.
 | 2   | Configure cache/CDN to prevent override of cache-related headers                  |
 | 3   | Leverage CDN security features designed to block such attacks                     |
 | 4   | Validate `Content-Type` matches the requested file extension (many CDNs do this)  |
-
-
-[← Return to OWASP Notes](/blog/owasp-notes)

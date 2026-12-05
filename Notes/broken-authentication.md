@@ -278,6 +278,3 @@ Content-Length: 51
 _token=ksjdflkdjfoisuefweu8riwkjf&email=user@email.com
 ```
 Consequently, if the server doesn't validate the `Host` header or blocks overriding headers, it can lead to a **1 Click Account Takeover**.
-
-
-[← Return to OWASP Notes](/blog/owasp-notes)

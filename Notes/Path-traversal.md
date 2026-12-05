@@ -79,6 +79,3 @@ Or sometimes it require user input to end with an expected format like `.png`:
 - Avoid passing user inputs into the file name related fields.
 - Compare user input with a whitelist of permitted values
 - After validating the supplied input, append the input to the base directory and use a platform filesystem API to canonicalize the path. Verify that the canonicalized path starts with the expected base directory.
-
-
-[← Return to OWASP Notes](/blog/owasp-notes)

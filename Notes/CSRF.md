@@ -299,5 +299,3 @@ rel="noreferrer" (HTML attribute)
 - User interaction proof (re-auth, CAPTCHA, 2FA for sensitive actions)
 - Login CSRF protection (CSRF token on login form)
 - Subdomain isolation (separate session cookies per subdomain)
-
-[← Return to OWASP Notes](/blog/owasp-notes)

@@ -71,5 +71,3 @@ which is mean the response is coming from cache.
 - Lock down dangerous headers
 - Separate dynamic and static data
 - Validate headers
-
-[← Return to OWASP Notes](/blog/owasp-notes)

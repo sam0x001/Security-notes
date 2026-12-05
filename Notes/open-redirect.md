@@ -105,5 +105,3 @@ Anyone who lands on his account page gets bounced to `evil.com`.
 https://hackerone.com/zendesk_session?locale_id=1&return_to=https://support.hackerone.com/ping/redirect_to_account?state=compayn:/
 ```
 The path is `hackerone.com` (trusted) → HackerOne’s Zendesk → `compayn.zendesk.com` (his account) → his JS runs → `evil.com`. The victim sees a hackerone.com link and no warning at any point.
-
-[← Return to OWASP Notes](/blog/owasp-notes)

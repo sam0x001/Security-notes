@@ -178,6 +178,3 @@ If you have to call an OS command using user-supplied input, perform a strong va
 - Validating against a whitelist of permitted values.
 - Validating that the input is a number.
 - Validating that the input contains only alphanumeric characters, no other syntax or whitespace.
-
-
-[← Return to OWASP Notes](/blog/owasp-notes)
